@@ -1,0 +1,381 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(to bottom, #fff7fa, #ffe6f0);
+  font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+    display: flex;
+    width: 100%;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #c94c7a;
+    color: white;
+    text-decoration: none;
+    position: sticky;
+    top: 0px;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.nav-links a {
+    color: white;
+    margin-left: 20px;
+    font-weight: 300;
+    position: relative;
+}
+
+
+.hero {
+    padding: 8% 20px; 
+    height: 685px;
+    background-color: #fde6ee;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url("https://wallpapers.com/images/hd/soft-pink-background-yb0r9mmths19r51v.jpg");
+    background-size: cover;
+    background-position: right center;
+    border-top: 1px solid #f3c6d3;
+    position: relative;
+    color: #000;
+}
+.hero * {
+  position: relative;
+  z-index: 2;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.6); /* light overlay */
+  z-index: 1;
+}
+
+.hero h1 {
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 26px;
+    padding: 20px;
+}
+
+.about {
+  background-color: #fff5f7;
+  display: flex;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding: 70px 20px;
+}
+
+
+.about-card {
+  background-color: #ffffff;
+  max-width: 700px;
+  width: 100%;
+  padding: 40px 35px;
+  border-radius: 18px;
+  animation: fadeUp 0.8s ease;
+  text-align: center;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+}
+
+.about::before {
+  background: rgba(255, 245, 247, 0.92);
+}
+
+
+.about-card h2 {
+  /* color: #c94f7c; */
+  color: #b76e79;
+  margin-bottom: 12px;
+}
+
+.about-line {
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #c94f7c;
+  margin: 0 auto 20px;
+  border-radius: 5px;
+}
+
+.about p {
+  font-size: 19px;
+  line-height: 1.8;
+  max-width: 720px;
+  margin: 0 auto;
+  color: #444;
+}
+
+.about h2 {
+  font-size: 28px;
+  letter-spacing: 0.5px;
+}
+
+.about-card p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #444;
+}
+
+.bouquet-section {
+    padding: 35px;
+    text-align: center;
+}
+
+.bouquet-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    margin: 50px;
+}
+
+.bouquet-card {
+    width: 230px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    position: relative;   
+}
+
+.bouquet-card:hover {
+     transform: translateY(-10px);
+}
+
+.bouquet-card img {
+    width: 100%;
+    height: 240px; 
+    object-fit: cover;
+}
+
+.bouquet-card h3 {
+    margin: 10px 0 5px;
+    font-size: 16px;
+}
+
+.price {
+    color: #c94c7a;
+    font-weight: bold;
+}
+
+.contact {
+    max-width: 700px;
+    margin: 60px auto; 
+    padding: 40px 30px; 
+    background-color: #fdecef;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.contact h2 {
+    color:  #c94f7c;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.contact-sub {
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.contact-info p{
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.explore-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #c94f7c;
+    color: white;
+    border-radius: 25px;
+    font-size: 25px;
+    font-weight: 300px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.explore-btn:hover {
+    background-color: #a63e65;
+    transform: translateY(-2px);
+}
+
+.site-footer {
+  background-color: #c94f7c;
+  color: #fff;
+  padding: 45px 20px;
+  text-align: center;
+  margin-top: 80px;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -5px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.bouquet-card:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 15px 40px rgba(201, 76, 122, 0.3);
+}
+
+
+
+/* MOBILE RESPONSIVE STYLES */
+@media (max-width: 760px) {
+
+  /* Navbar */
+  .navbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px 15px;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    margin-top: 8px;
+  }
+
+  .nav-links a {
+    margin: 8px 0;
+    font-size: 14px;
+  }
+
+  /* Hero Section */
+  .hero {
+    padding-top: 110px;   /* increase top space */
+    padding-bottom: 60px;
+  }
+
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .explore-btn {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+
+  /* About Section */
+  .about {
+    flex-direction: column;
+    padding: 30px 15px;
+    text-align: center;
+  }
+
+  .about-card {
+    padding: 25px 20px;
+  }
+
+  .about-card h2 {
+    font-size: 22px;
+  }
+
+  .about-card p {
+    font-size: 14px;
+  }
+
+  .bouquet-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .bouquet-card {
+    width: 90%;
+    max-width: 300px;
+  }
+
+  .bouquet-card img {
+    height: auto;
+    object-fit: contain;
+  }
+
+  .bouquet-card h3 {
+    font-size: 14px;
+  }
+
+  .price {
+    font-size: 14px;
+  }
+
+  .hero {
+    background-position: center;
+  }
+
+  .contact {
+    margin: 30px 15px;
+    padding: 30px 20px;
+  }
+
+  .contact h2 {
+    font-size: 22px;
+  }
+
+  .contact-sub {
+    font-size: 14px;
+  }
+
+  .contact-info p {
+    font-size: 14px;
+  }
+
+  .hero::before {
+    background: rgba(255, 255, 255, 0.75);  
+  }
+
+  .site-footer {
+    padding: 30px 15px;
+  }
+}
